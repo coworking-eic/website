@@ -21,7 +21,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:after-work-2026-11-24@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20261124T180000
 DTEND;TZID=Europe/Berlin:20261124T220000
 SUMMARY:After Work im Coworking
@@ -29,17 +29,8 @@ LOCATION:Coworking Eichsfeld\, Windische Gasse 11A\, 37308 Heilbad Heiligenstadt
 URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
-UID:after-work-2026-12-29@coworking-eic.de
-DTSTAMP:20261110T061709Z
-DTSTART;TZID=Europe/Berlin:20261229T180000
-DTEND;TZID=Europe/Berlin:20261229T220000
-SUMMARY:After Work im Coworking
-LOCATION:Coworking Eichsfeld\, Windische Gasse 11A\, 37308 Heilbad Heiligenstadt
-URL:https://www.coworking-eic.de/events/after-work
-END:VEVENT
-BEGIN:VEVENT
 UID:after-work-2027-01-26@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270126T180000
 DTEND;TZID=Europe/Berlin:20270126T220000
 SUMMARY:After Work im Coworking
@@ -48,7 +39,7 @@ URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
 UID:after-work-2027-02-23@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270223T180000
 DTEND;TZID=Europe/Berlin:20270223T220000
 SUMMARY:After Work im Coworking
@@ -57,7 +48,7 @@ URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
 UID:after-work-2027-03-30@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270330T180000
 DTEND;TZID=Europe/Berlin:20270330T220000
 SUMMARY:After Work im Coworking
@@ -66,7 +57,7 @@ URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
 UID:after-work-2027-04-27@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270427T180000
 DTEND;TZID=Europe/Berlin:20270427T220000
 SUMMARY:After Work im Coworking
@@ -75,7 +66,7 @@ URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
 UID:after-work-2027-05-25@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270525T180000
 DTEND;TZID=Europe/Berlin:20270525T220000
 SUMMARY:After Work im Coworking
@@ -84,7 +75,7 @@ URL:https://www.coworking-eic.de/events/after-work
 END:VEVENT
 BEGIN:VEVENT
 UID:after-work-2027-06-29@coworking-eic.de
-DTSTAMP:20261110T061709Z
+DTSTAMP:20261202T120435Z
 DTSTART;TZID=Europe/Berlin:20270629T180000
 DTEND;TZID=Europe/Berlin:20270629T220000
 SUMMARY:After Work im Coworking

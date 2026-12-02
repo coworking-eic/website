@@ -6,7 +6,6 @@ bildAlt: After Work im Coworking Eichsfeld
 adresse: Windische Gasse 11A, 37308 Heilbad Heiligenstadt
 termine:
   - { datum: "2026-11-24", von: "18:00", bis: "22:00" }
-  - { datum: "2026-12-29", von: "18:00", bis: "22:00" }
   - { datum: "2027-01-26", von: "18:00", bis: "22:00" }
   - { datum: "2027-02-23", von: "18:00", bis: "22:00" }
   - { datum: "2027-03-30", von: "18:00", bis: "22:00" }
