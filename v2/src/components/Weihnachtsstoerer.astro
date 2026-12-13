@@ -1,0 +1,99 @@
+---
+// Weihnachtlicher Störer auf der Startseite.
+// Entfernen: in src/pages/index.astro die Zeile <Weihnachtsstoerer /> löschen.
+const link =
+  "https://coworking-eichsfeld.cobot.me/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAae_MrCcdDIxZ-sGety1aTz3R4HN1WuyAOXjrYPrUQURm_CXDocIG4X54oCwhA_aem_Z_Ju_p6KkhunQ3WPoZETsw";
+---
+
+<a class="stoerer" href={link} target="_blank" rel="noopener">
+  <svg class="stern" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true">
+    <path
+      d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 2l-2 2.5M12 2l2 2.5M12 22l-2-2.5M12 22l2-2.5M3.3 7l3.1.4M3.3 7l1.2 2.9M20.7 17l-3.1-.4M20.7 17l-1.2-2.9M3.3 17l1.2-2.9M3.3 17l3.1-.4M20.7 7l-1.2 2.9M20.7 7l-3.1.4"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.6"
+      stroke-linecap="round"
+    />
+  </svg>
+  <span class="text">Unser Weihnachts&shy;special</span>
+  <span class="pfeil" aria-hidden="true">Jetzt ansehen →</span>
+</a>
+
+<style>
+  .stoerer {
+    position: absolute;
+    z-index: 2;
+    top: clamp(20px, 4vw, 48px);
+    right: var(--rand);
+    --groesse: clamp(118px, 17vw, 178px);
+    width: var(--groesse);
+    height: var(--groesse);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background: radial-gradient(circle at 35% 30%, #d8333a, #a3141c 70%);
+    border: 3px dashed var(--akzent);
+    outline: 6px solid #a3141c;
+    box-shadow: 0 12px 30px rgb(0 0 0 / 0.35);
+    transform: rotate(-12deg);
+    transition: transform 0.25s;
+    animation: wippen 4s ease-in-out infinite;
+  }
+  .stoerer:hover,
+  .stoerer:focus-visible {
+    color: #fff;
+    transform: rotate(-4deg) scale(1.06);
+    animation-play-state: paused;
+  }
+  .stoerer:focus-visible {
+    outline-color: #fff;
+  }
+  .stern {
+    color: var(--akzent);
+  }
+  .text {
+    font-weight: 700;
+    font-size: clamp(0.95rem, 1.7vw, 1.2rem);
+    line-height: 1.1;
+    hyphens: manual;
+  }
+  .pfeil {
+    font-size: clamp(0.7rem, 1.1vw, 0.8rem);
+    font-weight: 500;
+    color: var(--akzent-hell);
+    white-space: nowrap;
+  }
+  @media (max-width: 600px) {
+    .stern {
+      width: 22px;
+      height: 22px;
+    }
+    .text {
+      font-size: 0.88rem;
+    }
+    .pfeil {
+      display: none;
+    }
+  }
+  @keyframes wippen {
+    0%,
+    100% {
+      transform: rotate(-12deg);
+    }
+    50% {
+      transform: rotate(-7deg) translateY(-3px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .stoerer {
+      animation: none;
+    }
+  }
+</style>

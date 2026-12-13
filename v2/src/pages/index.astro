@@ -4,6 +4,7 @@ import Seite from "../layouts/Seite.astro";
 import TerminKarte from "../components/TerminKarte.astro";
 import PartnerWand from "../components/PartnerWand.astro";
 import Aufruf from "../components/Aufruf.astro";
+import Weihnachtsstoerer from "../components/Weihnachtsstoerer.astro";
 import { standorte } from "../data/standorte";
 import { verein, social } from "../data/site";
 import { kommendeTermine } from "../lib/termine";
@@ -61,6 +62,7 @@ const vorteile = [
   <section class="hero">
     <Image src={hero} alt="Menschen im Gespräch im Coworking Space Heiligenstadt" widths={[800, 1400, 2000]} sizes="100vw" loading="eager" class="hero-bild" />
     <div class="hero-schleier"></div>
+    <Weihnachtsstoerer />
     <div class="container hero-inhalt">
       <span class="kicker">Coworking im Eichsfeld · seit 2021</span>
       <h1>vernetzen,<br />inspirieren,<br />gemeinsam arbeiten.</h1>
