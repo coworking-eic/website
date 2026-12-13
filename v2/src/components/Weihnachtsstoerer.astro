@@ -1,8 +1,9 @@
 ---
 // Weihnachtlicher Störer auf der Startseite.
 // Entfernen: in src/pages/index.astro die Zeile <Weihnachtsstoerer /> löschen.
-const link =
-  "https://coworking-eichsfeld.cobot.me/?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAae_MrCcdDIxZ-sGety1aTz3R4HN1WuyAOXjrYPrUQURm_CXDocIG4X54oCwhA_aem_Z_Ju_p6KkhunQ3WPoZETsw";
+import { verein } from "../data/site";
+
+const link = verein.buchung;
 ---
 
 <a class="stoerer" href={link} target="_blank" rel="noopener">
